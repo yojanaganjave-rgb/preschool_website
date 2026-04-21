@@ -1,0 +1,93 @@
+/* Teacher Dashboard Specific Styles */
+body.bg-light-blue {
+    background-color: #f4f7fb;
+}
+
+.teacher-sidebar {
+    min-height: 100vh;
+    background-color: #103741; /* Matches main site primary dark */
+    color: white;
+}
+
+.teacher-sidebar .brand-title {
+    font-family: 'Lobster Two', cursive;
+    font-weight: 700;
+}
+
+.teacher-sidebar a {
+    color: #a7ced9;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s;
+    font-size: 1.05rem;
+}
+
+.teacher-sidebar a:hover, .teacher-sidebar a.active {
+    color: white;
+    background-color: #FE5D37; /* Matches main site primary orange */
+}
+
+.teacher-sidebar a i {
+    width: 30px;
+    font-size: 1.2rem;
+}
+
+.card-stat {
+    border-left: 4px solid #FE5D37;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+}
+
+.card-stat:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.table-custom th {
+    background-color: #103741;
+    color: white;
+}
+
+/* Authentication Page Styles */
+.login-page {
+    background-image: url('../img/carousel-1.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.login-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(16, 55, 65, 0.85); /* Dark overlay */
+}
+
+.login-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-card .btn-primary {
+    background-color: #FE5D37;
+    border-color: #FE5D37;
+}
+
+.login-card .btn-primary:hover {
+    background-color: #e54d28;
+    border-color: #e54d28;
+}
